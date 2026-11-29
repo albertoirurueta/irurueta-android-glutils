@@ -32,7 +32,7 @@ camera and OpenGL matrix helpers.
 | Latest release | `1.1.13` |
 | Platform | Android |
 | Min / compile SDK | `minSdk` 26, `compileSdk` 36 |
-| Kotlin / AGP | Kotlin 2.4.21, Android Gradle Plugin 9.5.1 |
+| Kotlin / AGP | Kotlin 2.4.21, Android Gradle Plugin 9.5.3 |
 | License | Apache License 2.0 |
 | CI | GitHub Actions: `develop` branch builds, release builds (Maven Central publish and docs deploy), weekly security scans |
 | Quality | SonarCloud, JaCoCo coverage, Android Lint, Dokka API docs |

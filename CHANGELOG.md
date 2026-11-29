@@ -7,6 +7,14 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+### Changed
+
+- Upgraded the build to Android Gradle Plugin 9.5.3 and Gradle 9.9.3.
+- Updated `irurueta-geometry` (exposed as an `api` dependency) to 1.6.2.
+- Updated Robolectric to 4.18.1.
+- Sample app: updated the Compose BOM to 2026.11.01, which requires compiling the app against API 37.1. The library
+  itself still compiles against API 36.
+
 ## [1.1.13] - 2026-11-20
 
 First release published to Maven Central with the 1.1.12 changes; 1.1.12 was tagged but never published.
