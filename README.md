@@ -28,8 +28,8 @@ camera and OpenGL matrix helpers.
 | --- | --- |
 | Language | Kotlin (Java 17 bytecode) |
 | Build tool | Gradle (Kotlin DSL) |
-| Current development version | `1.2.0-SNAPSHOT` |
-| Latest release | `1.1.13` |
+| Current development version | `1.3.0-SNAPSHOT` |
+| Latest release | `1.2.0` |
 | Platform | Android |
 | Min / compile SDK | `minSdk` 26, `compileSdk` 36 |
 | Kotlin / AGP | Kotlin 2.4.21, Android Gradle Plugin 9.5.3 |
@@ -68,7 +68,7 @@ The library is published on Maven Central. Add the dependency to your module's `
 Latest release
 
 ```kotlin
-implementation("com.irurueta:irurueta-android-glutils:1.1.13")
+implementation("com.irurueta:irurueta-android-glutils:1.2.0")
 ```
 
 ## Quick Example
