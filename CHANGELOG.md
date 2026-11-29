@@ -7,6 +7,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+## [1.2.0] - 2026-11-29
+
 ### Changed
 
 - Upgraded the build to Android Gradle Plugin 9.5.3 and Gradle 9.9.3.
@@ -190,7 +192,8 @@ Tagged but not published to Maven Central (the release pipeline failed); use 1.1
 - `CameraConverter`, `CameraToDisplayOrientation` and `OrientationHelper` utilities for camera matrices and
   camera-to-display orientation handling.
 
-[Unreleased]: https://github.com/albertoirurueta/irurueta-android-glutils/compare/1.1.13...HEAD
+[Unreleased]: https://github.com/albertoirurueta/irurueta-android-glutils/compare/1.2.0...HEAD
+[1.2.0]: https://github.com/albertoirurueta/irurueta-android-glutils/compare/1.1.13...1.2.0
 [1.1.13]: https://github.com/albertoirurueta/irurueta-android-glutils/compare/1.1.12...1.1.13
 [1.1.12]: https://github.com/albertoirurueta/irurueta-android-glutils/compare/1.1.11...1.1.12
 [1.1.11]: https://github.com/albertoirurueta/irurueta-android-glutils/compare/1.1.10...1.1.11
