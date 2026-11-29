@@ -12,14 +12,19 @@ plugins {
 
 android {
     namespace = "com.irurueta.android.glutils.app"
-    compileSdk = 36
+    // Compose (BOM 2026.11.01) requires compiling against API 37.1 or later
+    compileSdk {
+        version = release(37) {
+            minorApiLevel = 1
+        }
+    }
 
     defaultConfig {
         applicationId = "com.irurueta.android.glutils.app"
         minSdk = 26
         targetSdk = 36
-        versionCode = 12
-        versionName = "1.1.13"
+        versionCode = 13
+        versionName = "1.2.0"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
 
@@ -78,7 +83,7 @@ sonar {
         property("sonar.sourceEncoding", "UTF-8")
         property("sonar.exclusions", "**/*Test*/**,*.json,'**/*test*/**,**/.gradle/**,**/R.class")
 
-        val libraries = project.android.sdkDirectory.path + "/platforms/android-36/android.jar"
+        val libraries = project.android.sdkDirectory.path + "/platforms/android-37.1/android.jar"
         property("sonar.libraries", libraries)
         property("sonar.java.libraries", libraries)
         property("sonar.java.test.libraries", libraries)
