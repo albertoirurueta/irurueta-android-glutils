@@ -134,6 +134,13 @@ jobs:
             TITLE="Sync ${NEXT_SNAPSHOT}"
             BODY="Merges \`main\` back into \`develop\` after releasing \`${RELEASE_VERSION}\`, and bumps the development version to \`${NEXT_SNAPSHOT}\` in \`lib/build.gradle.kts\`/\`app/build.gradle.kts\`, \`README.md\`, and the Antora docs."
           fi
+          # Pull requests opened with GITHUB_TOKEN (github-actions[bot]) only run their workflows after a maintainer
+          # approves them. Merging before approving leaves the pending run to expire as a failure, so say it in the
+          # pull request itself.
+          BODY="${BODY}
+
+          > [!IMPORTANT]
+          > This pull request was opened by \`github-actions[bot]\`, so its checks wait for approval. Click **Approve workflows to run** below and wait for them to pass before merging; merging first makes the pending run fail with \"required approval but was not approved before it expired\"."
           gh pr create \
             --base develop \
             --head "${{ steps.versions.outputs.sync_branch }}" \
